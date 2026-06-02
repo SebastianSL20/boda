@@ -1,0 +1,11 @@
+<!-- Bootstrap -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Chart JS -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<!-- JS Propio -->
+<script src="/boda/js/funciones.js"></script>
+
+</body>
+</html>
